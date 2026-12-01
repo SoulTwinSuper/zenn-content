@@ -1,0 +1,27 @@
+title: "AIを使用したシステム開発の技法：概念"
+summary: |
+  開発歴40年の著者が、AIと共に運用してきた実システム（Soul-Twin）の記録から、
+  AI時代のシステム開発の「任せる」と「決める」を整理する入門書。
+  10の原則、工程と成果物の地図、15の失敗パターン、失敗と復旧の実例、
+  実習システム（社内ヘルプデスク）の紹介を収録。全章無料。
+  本書は、著者（開発歴40年）が、AI（Claude）の補助を受けて執筆しています。
+  内容の判断と責任は、著者にあります。
+topics:
+  - ai
+  - claudecode
+  - システム開発
+published: true
+price: 0
+chapters:
+  - chapter1
+  - chapter2
+  - chapter3
+  - chapter4
+  - chapter5
+  - chapter6
+  - chapter7
+  - chapter8
+  - chapter9
+  - appendix-a
+  - appendix-b
+  - appendix-c
