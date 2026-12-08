@@ -1,0 +1,28 @@
+title: "AIを使用したシステム開発の技法：基礎編"
+summary: |
+  AI と開発する「土台」を、8 つにまとめた巻。環境と権限、開発の進め方、指示の書き方、
+  文脈の管理、記録の型、ブランチ・PR・CI、レビューの型、安全。
+  土台が弱いと、AI は、速く、間違える。実習システム（社内ヘルプデスク）に土台を入れます。
+  第 1 章は、いつでも無料で読めます。
+  本書は、著者（開発歴40年）が、AI（Claude）の補助を受けて執筆しています。
+  内容の判断と責任は、著者にあります。
+topics:
+  - ai
+  - claudecode
+  - システム開発
+published: true
+price: 0
+chapters:
+  - chapter1
+  - chapter2
+  - chapter3
+  - chapter4
+  - chapter5
+  - chapter6
+  - chapter7
+  - chapter8
+  - chapter9
+  - chapter10
+  - appendix-a
+  - appendix-b
+  - appendix-c
